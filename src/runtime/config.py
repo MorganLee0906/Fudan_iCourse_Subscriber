@@ -30,7 +30,7 @@ MODEL_PROVIDERS: list[dict] = [
         "name": "local_llm",
         "api_key_env": "LLM_API_KEY",
         "base_url_env": "LLM_BASE_URL",
-        "default_base_url": "llm.eric310.tech/v1/",
+        "default_base_url": "https://llm.eric310.tech/v1/",
         "models": [
             "glm-5.3-flash",
         ],
